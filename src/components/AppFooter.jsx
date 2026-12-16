@@ -5,7 +5,7 @@ import { ExternalLink } from "lucide-react";
 const APPS = [
   {
     name: "Bitácora de Encuadernación",
-    url: "https://bind-calm-create.base44.app",
+    url: "https://encuaderna.github.io/encuaderna/",
     icon: "📚",
   },
   {
@@ -15,7 +15,7 @@ const APPS = [
   },
   {
     name: "ImpoSimple",
-    url: "https://print-masked-flow-pro.base44.app",
+    url: "https://encuaderna.github.io/imposimple/",
     icon: "🖨️",
   },
   {

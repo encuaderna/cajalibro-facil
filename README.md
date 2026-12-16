@@ -13,7 +13,7 @@
 
 Haz clic en el siguiente enlace y empieza directamente en el navegador, sin instalar nada:
 
-**Abrir app:** https://box-craft-logic.base44.app
+**Abrir app:** https://encuaderna.github.io/cajalibro-facil/
 
 ## Para quien es
 
